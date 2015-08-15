@@ -1,0 +1,2 @@
+* Corrigé la fonction `getNbr_soumissions` pour être capable de traiter plus que 9 soumissionnaires
+* Ajout de la fonction `est_huis_clos(texte)`. Vérifie si la décision est à huis clos, en tel cas, il n'y a pas de contrat dans l'ordre du jour
